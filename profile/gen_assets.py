@@ -139,7 +139,7 @@ if __name__ == "__main__":
                                        ("building", "Em construção"), ("stack", "Tecnologias"),
                                        ("activity", "Atividade"), ("contact", "Contato")], 1):
         title(slug, f"{n:02}", label)
-    project("hefesto", 880, 226, "MONITORAMENTO · INFRAESTRUTURA", "Hefesto",
+    project("printsentinel", 880, 226, "MONITORAMENTO · INFRAESTRUTURA", "PrintSentinel",
             ["Acompanha impressoras de rede via SNMP: suprimentos, alertas, custos e histórico técnico",
              "em um painel web. Tem coletor para Windows, testes automatizados e vídeo de apresentação."],
             ["Node.js", "SNMP", "SQLite", "C#", "PowerShell"], EMBER)

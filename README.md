@@ -13,7 +13,7 @@
 ## <img src="profile/title-projects.svg" width="880" alt="Projetos em destaque" />
 
 <p align="center">
-  <a href="https://github.com/SaruAkaza/Hefesto"><img src="profile/project-hefesto.svg" width="100%" alt="Hefesto: monitoramento de impressoras de rede via SNMP, com suprimentos, alertas, custos e histórico técnico." /></a>
+  <a href="https://github.com/SaruAkaza/PrintSentinel"><img src="profile/project-printsentinel.svg" width="100%" alt="PrintSentinel: monitoramento de impressoras de rede via SNMP, com suprimentos, alertas, custos e histórico técnico." /></a>
 </p>
 <p align="center">
   <a href="https://github.com/SaruAkaza/rifa-acampamento-jovens"><img src="profile/project-sorteiae.svg" width="49%" alt="Sorteiaê: campanhas com reserva atômica de números, Pix e cartão, painel financeiro e sorteio auditável." /></a>
