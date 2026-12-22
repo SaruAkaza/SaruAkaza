@@ -90,11 +90,11 @@ def about():
     save("about.svg", 880, 308, "Sobre Matheus Izaias", body)
 
 
-def project(slug, w, h, kicker, name, rows, tags, color):
+def project(slug, w, h, kicker, name, rows, tags, color, link="ver código ↗"):
     body = (panel(w, h) + f'<rect x="28" y="1" width="72" height="4" rx="2" fill="{color}"/>'
             + text(28, 42, kicker, 12, color, 700, MONO) + text(28, 80, name, 29, TEXT, 800)
             + lines(28, 114, rows, 24, size=16.5, color=MUTED)
-            + chips(28, h - 48, tags, color)[0] + text(w - 28, 42, "ver código ↗", 13, MUTED, anchor="end"))
+            + chips(28, h - 48, tags, color)[0] + text(w - 28, 42, link, 13, MUTED, anchor="end"))
     save(f"project-{slug}.svg", w, h, f"{name}: {' '.join(rows)}", body)
 
 
@@ -143,6 +143,10 @@ if __name__ == "__main__":
             ["Acompanha impressoras de rede via SNMP: suprimentos, alertas, custos e histórico técnico",
              "em um painel web. Tem coletor para Windows, testes automatizados e vídeo de apresentação."],
             ["Node.js", "SNMP", "SQLite", "C#", "PowerShell"], EMBER)
+    project("mana", 880, 226, "APP WEB · EDUCAÇÃO", "Maná",
+            ["Conhecer a Bíblia um pouco a cada dia: 51 lições, devocional, uso sem internet e painel",
+             "para o líder. Está no ar e atende várias igrejas em um só servidor."],
+            ["JavaScript", "Node.js", "PostgreSQL", "Docker", "PWA"], AMBER, "ver projeto ↗")
     project("sorteiae", 430, 250, "WEB · PAGAMENTOS", "Sorteiaê",
             ["Campanhas com reserva atômica de", "números, Pix e cartão, painel", "financeiro e sorteio auditável."],
             ["Next.js", "TypeScript", "Prisma"], AMBER)
