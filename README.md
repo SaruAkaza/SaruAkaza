@@ -1,75 +1,42 @@
-# Hi, I'm Matheus Izaias 👋
+<p align="center">
+  <img src="profile/header.svg" width="100%" alt="Matheus Izaias. Operações de TI, automação, software e IA." />
+</p>
 
-### IT Operations Analyst | Automation | Generative AI | Software Engineering
+<p align="center">
+  <a href="https://www.linkedin.com/in/matheus-izaias-elidio-moreira-757306234/"><img src="profile/linkedin.svg" height="44" alt="Falar com Matheus no LinkedIn" /></a>
+</p>
 
-I work at the intersection of **IT Operations, automation, software development and artificial intelligence**, turning operational problems into practical technical solutions.
+## <img src="profile/title-about.svg" width="880" alt="Sobre" />
 
-Currently, I work with enterprise IT environments while expanding my experience in **PowerShell, Python, JavaScript/Node.js, Git, cloud technologies and AI-based systems**.
+<img src="profile/about.svg" width="880" alt="Trabalho com operações de TI na Capgemini e estudo Análise e Desenvolvimento de Sistemas na Universidade Cruzeiro do Sul. Construo ferramentas para monitorar, automatizar e simplificar o trabalho do dia a dia." />
 
-## 🎯 Current Focus
+## <img src="profile/title-projects.svg" width="880" alt="Projetos em destaque" />
 
-- IT Operations & Troubleshooting
-- Automation with PowerShell and Python
-- Generative AI & AI Agents
-- Backend Development
-- Infrastructure Monitoring
-- Software Engineering
+<p align="center">
+  <a href="https://github.com/SaruAkaza/Hefesto"><img src="profile/project-hefesto.svg" width="100%" alt="Hefesto: monitoramento de impressoras de rede via SNMP, com suprimentos, alertas, custos e histórico técnico." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/SaruAkaza/rifa-acampamento-jovens"><img src="profile/project-sorteiae.svg" width="49%" alt="Sorteiaê: campanhas com reserva atômica de números, Pix e cartão, painel financeiro e sorteio auditável." /></a>
+  <a href="https://github.com/SaruAkaza/PromptForge"><img src="profile/project-promptforge.svg" width="49%" alt="PromptForge: transforma ideias em prompts e põe várias IAs para debater até chegar a um consenso." /></a>
+</p>
 
-## 🚀 Featured Projects
+## <img src="profile/title-building.svg" width="880" alt="Em construção" />
 
-### 🖨️ [Hefesto Print Monitor](https://github.com/SaruAkaza/Hefesto-Print-Monitor)
+<img src="profile/building.svg" width="880" alt="SmartMarket: planeja compras de mercado com agentes de IA. Comunhão: plataforma devocional para igrejas. App Maromba: diário de academia." />
 
-Enterprise printer monitoring platform with **SNMP telemetry, supply forecasting, usage analytics and centralized management**.
+<p align="center"><sub>Repositórios privados enquanto estão em desenvolvimento.</sub></p>
 
-**Tech:** Node.js · Express · SQLite · SNMP · JavaScript
+## <img src="profile/title-stack.svg" width="880" alt="Tecnologias" />
 
----
+<img src="profile/stack.svg" width="880" alt="Windows, Active Directory, ServiceNow, Jira, TCP/IP, DNS, SNMP, PowerShell, Python, GitHub Actions, Docker, JavaScript, TypeScript, Node.js, Express, React, Next.js, Prisma, SQL, PostgreSQL, SQLite, REST APIs, IA generativa, agentes de IA, engenharia de prompt e Azure." />
 
-### 🤖 [Daemon](https://github.com/SaruAkaza/daemon)
+## <img src="profile/title-activity.svg" width="880" alt="Atividade" />
 
-Multi-agent knowledge ingestion and validation pipeline for transforming source material into **structured, traceable and searchable data**.
+<img src="profile/activity.svg" width="880" alt="Contribuições nos últimos 12 meses e linguagens usadas nos projetos públicos." />
 
-**Tech:** Python · JSON Schema · Automated Testing · Data Validation · GitHub Workflows
+## <img src="profile/title-contact.svg" width="880" alt="Contato" />
 
----
-
-### 🧠 [PromptForge](https://github.com/SaruAkaza/PromptForge)
-
-Desktop AI workspace for **prompt engineering and multi-model deliberation** across multiple LLM providers.
-
-**Focus:** Generative AI · Prompt Engineering · LLM Integration · Multi-model workflows
-
-## 🛠️ Technologies & Skills
-
-**Operations & Infrastructure**  
-Windows · Active Directory · ServiceNow · Jira · Networking · TCP/IP · DNS · Troubleshooting
-
-**Automation & Development**  
-PowerShell · Python · JavaScript · Node.js · Express · Git · GitHub · SQL · SQLite · REST APIs
-
-**AI & Cloud**  
-Artificial Intelligence · Generative AI · Prompt Engineering · AI Agents · Microsoft Azure
-
-## 📚 Currently
-
-- 🎓 Studying **Systems Analysis and Development** at Universidade Cruzeiro do Sul
-- 💼 Working in **IT Operations** at Capgemini
-- 🚀 Building projects focused on automation, monitoring, software engineering and AI
-- 📖 Expanding my knowledge in Azure AI, endpoint management and agentic systems
-
-## 🧭 Career Direction
-
-My professional development follows this path:
-
-**IT Operations → Automation → Software Engineering → Artificial Intelligence**
-
-My long-term interests include **solution architecture, technical leadership and team development**.
-
-## 🔗 Connect with me
-
-- [LinkedIn](https://www.linkedin.com/in/matheus-izaias-elidio-moreira-757306234/)
-- Explore my repositories here on GitHub
-
----
-
-> Building practical solutions, learning continuously, and turning operational challenges into technology.
+<p align="center">
+  Aberto a oportunidades em <strong>automação e desenvolvimento de software</strong>.<br/>
+  <a href="https://www.linkedin.com/in/matheus-izaias-elidio-moreira-757306234/">LinkedIn</a> · <a href="https://github.com/SaruAkaza?tab=repositories">Repositórios</a>
+</p>
